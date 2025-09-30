@@ -1,0 +1,1 @@
+export default function Placeholder(){return <main className='p-6'>PlayerProfile component placeholder — deployment scaffold OK. Once live, replace this file with your full component from canvas (same path).</main>}
